@@ -2,7 +2,7 @@
 
 1. Type the following command to create an empty file:
 > =>touch $filename 
-Replace $filename with the name of your file.
+> Replace $filename with the name of your file.
 2.  Add the file to Git using the following command:
 > =>git add $filename 
 3. Check the current file permission using the following command:
